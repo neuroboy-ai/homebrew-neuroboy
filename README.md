@@ -1,5 +1,7 @@
 # Homebrew Tap for NEUROBOY 9B
 
+**English** · [日本語](README_JA.md) · [简体中文](README_ZH.md)
+
 Install the signed, Apple-notarized macOS desktop app (Apple Silicon) in one line:
 
 ```bash
