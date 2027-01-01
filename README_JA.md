@@ -5,7 +5,7 @@
 Apple Silicon Mac 向けのオフラインローカルAIコンソール（Qwen3.5-9B + 29.6MB 専門LoRAカートリッジ 5ms切替）を1行でインストール：
 
 ```bash
-brew install --cask LJ-XRPL/neuroboy/neuroboy
+brew install --cask neuroboy-ai/tap/neuroboy
 ```
 
 ## 無料・読み取り専用 MCP サーバー（Claude Code・Cursor・Codex）

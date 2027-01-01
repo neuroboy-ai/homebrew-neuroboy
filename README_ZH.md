@@ -5,7 +5,7 @@
 一行命令安装 Apple Silicon Mac 本地离线专业 AI 控制台（Qwen3.5-9B 底座 + 29.6MB 专业 LoRA 卡带 5ms 热切换）：
 
 ```bash
-brew install --cask LJ-XRPL/neuroboy/neuroboy
+brew install --cask neuroboy-ai/tap/neuroboy
 ```
 
 ## 免费免 API Key 只读 MCP 服务器（Claude Code / Cursor / Codex）
