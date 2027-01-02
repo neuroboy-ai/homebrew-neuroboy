@@ -1,6 +1,6 @@
 cask "neuroboy" do
-  version "1.0.21"
-  sha256 "88fded048807a0277bd7e9c2f20ca7896b8ccf8c3c9fd159c07ca06b30dfcaa2"
+  version "1.0.22"
+  sha256 "6eb47745899eb3114fbd3896b1b7b775c1088c933761a8fa21d8cffc6b75c48f"
 
   url "https://neuroboy.ai/downloads/NEUROBOY-9B-#{version}.app.tar.gz"
   name "NEUROBOY 9B"
